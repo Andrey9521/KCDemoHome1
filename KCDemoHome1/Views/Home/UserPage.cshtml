@@ -1,0 +1,15 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-primary text-white">
+            <h2>Особистий кабінет</h2>
+        </div>
+        <div class="card-body">
+            <p class="fs-5">Вітаємо, <strong>@User.Identity?.Name</strong>!</p>
+            <p class="fs-6">Ця сторінка доступна лише користувачам з роллю <span class="badge bg-info">user</span>.</p>
+        </div>
+    </div>
+</div>

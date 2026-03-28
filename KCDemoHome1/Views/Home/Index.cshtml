@@ -1,0 +1,76 @@
+﻿@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Головна";
+}
+
+<div class="container mt-5">
+
+    <div class="p-5 rounded shadow-lg text-center bg-light border">
+        <h1 class="display-3 fw-bold text-primary">Keycloak Demo</h1>
+        <p class="lead text-secondary">ASP.NET Core + Keycloak авторизація</p>
+        <hr class="my-4">
+
+        @if (User.Identity?.IsAuthenticated ?? false)
+        {
+            <p class="fs-5 text-dark">Ви увійшли як <strong>@User.Identity.Name</strong></p>
+            <div class="d-flex justify-content-center gap-3 mt-4">
+                <a class="btn btn-outline-primary btn-lg fw-bold" asp-controller="Home" asp-action="UserPage">
+                    <i class="bi bi-person"></i> Особистий кабінет
+                </a>
+                <a class="btn btn-outline-warning btn-lg fw-bold" asp-controller="Home" asp-action="AdminPage">
+                    <i class="bi bi-shield-lock"></i> Адмінка
+                </a>
+                <a class="btn btn-outline-danger btn-lg fw-bold" asp-controller="Home" asp-action="Logout">
+                    <i class="bi bi-box-arrow-right"></i> Вийти
+                </a>
+            </div>
+        }
+        else
+        {
+            <p class="fs-5 text-dark">Ви ще не увійшли.</p>
+            <div class="d-flex justify-content-center gap-3 mt-4">
+                <a class="btn btn-success btn-lg fw-bold px-4" asp-controller="Home" asp-action="Login">
+                    <i class="bi bi-box-arrow-in-right"></i> Увійти
+                </a>
+                <a class="btn btn-info btn-lg fw-bold px-4" asp-controller="Home" asp-action="Register">
+                    <i class="bi bi-person-plus"></i> Зареєструватися
+                </a>
+            </div>
+        }
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-lock-fill display-4 text-primary"></i>
+                    <h4 class="mt-3">Безпечна авторизація</h4>
+                    <p class="text-muted">Keycloak забезпечує захищений вхід та управління ролями користувачів.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mt-4 mt-md-0">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-people-fill display-4 text-success"></i>
+                    <h4 class="mt-3">Ролі користувачів</h4>
+                    <p class="text-muted">Нові користувачі отримують роль <span class="badge bg-info">user</span>, адміністратори мають розширені права.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mt-4 mt-md-0">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-speedometer2 display-4 text-warning"></i>
+                    <h4 class="mt-3">Швидка інтеграція</h4>
+                    <p class="text-muted">ASP.NET Core легко інтегрується з Keycloak через OpenID Connect.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-5 text-center">
+        <p class="text-muted">Цей демо‑проєкт показує інтеграцію ASP.NET Core з Keycloak для автентифікації та авторизації.</p>
+    </div>
+</div>
+

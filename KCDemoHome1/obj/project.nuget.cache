@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "dgSpecHash": "qrfbt8mBqHA=",
+  "success": true,
+  "projectFilePath": "D:\\Save program IT\\C#\\KCDemoHome1\\KCDemoHome1\\KCDemoHome1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\abara\\.nuget\\packages\\microsoft.aspnetcore.authentication.cookies\\2.3.9\\microsoft.aspnetcore.authentication.cookies.2.3.9.nupkg.sha512",
+    "C:\\Users\\abara\\.nuget\\packages\\microsoft.aspnetcore.authentication.openidconnect\\10.0.5\\microsoft.aspnetcore.authentication.openidconnect.10.0.5.nupkg.sha512",
+    "C:\\Users\\abara\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.16.0\\microsoft.identitymodel.abstractions.8.16.0.nupkg.sha512",
+    "C:\\Users\\abara\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.16.0\\microsoft.identitymodel.jsonwebtokens.8.16.0.nupkg.sha512",
+    "C:\\Users\\abara\\.nuget\\packages\\microsoft.identitymodel.logging\\8.16.0\\microsoft.identitymodel.logging.8.16.0.nupkg.sha512",
+    "C:\\Users\\abara\\.nuget\\packages\\microsoft.identitymodel.protocols\\8.0.1\\microsoft.identitymodel.protocols.8.0.1.nupkg.sha512",
+    "C:\\Users\\abara\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\8.0.1\\microsoft.identitymodel.protocols.openidconnect.8.0.1.nupkg.sha512",
+    "C:\\Users\\abara\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.16.0\\microsoft.identitymodel.tokens.8.16.0.nupkg.sha512",
+    "C:\\Users\\abara\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.16.0\\system.identitymodel.tokens.jwt.8.16.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.AspNetCore.Authentication.Cookies не будет урезано. Рассмотрите возможность удаления этого пакета из зависимостей, так как он, вероятно, не требуется.",
+      "projectPath": "D:\\Save program IT\\C#\\KCDemoHome1\\KCDemoHome1\\KCDemoHome1.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Save program IT\\C#\\KCDemoHome1\\KCDemoHome1\\KCDemoHome1.csproj",
+      "libraryId": "Microsoft.AspNetCore.Authentication.Cookies",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

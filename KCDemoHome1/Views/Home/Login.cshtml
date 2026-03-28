@@ -1,0 +1,18 @@
+﻿@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Вхід";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-success text-white text-center">
+            <h2>Вхід</h2>
+        </div>
+        <div class="card-body text-center">
+            <p class="fs-5">Для входу використовується Keycloak. Натисніть кнопку нижче:</p>
+            <a class="btn btn-success btn-lg mt-3" asp-controller="Home" asp-action="Login">
+                <i class="bi bi-box-arrow-in-right"></i> Увійти через Keycloak
+            </a>
+        </div>
+    </div>
+</div>

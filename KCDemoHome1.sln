@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KCDemoHome1", "KCDemoHome1\KCDemoHome1.csproj", "{7BCFD462-505F-4AF7-8E5C-8724FF781FEE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7BCFD462-505F-4AF7-8E5C-8724FF781FEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BCFD462-505F-4AF7-8E5C-8724FF781FEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BCFD462-505F-4AF7-8E5C-8724FF781FEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BCFD462-505F-4AF7-8E5C-8724FF781FEE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
